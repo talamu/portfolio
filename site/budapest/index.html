@@ -79,6 +79,8 @@ nav a.today{background:var(--accent);border-color:var(--accent);color:var(--acce
 .tag{display:inline-block;margin-top:6px;font-size:12px;font-weight:600;color:var(--note);border:1px solid var(--note);border-radius:6px;padding:0 7px}
 .map{display:inline-flex;align-items:center;gap:6px;margin-top:8px;text-decoration:none;font-size:14px;font-weight:500;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:5px 12px}
 .map::before{content:"";width:9px;height:9px;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg)}
+.tag.done{background:var(--note);color:var(--bg)}
+.list li.ok span{color:var(--note);font-weight:600}
 .pics{margin-inline-start:6px}
 .pics::before{border-radius:2px;transform:none}
 .stop img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:6px 0 8px;background:var(--line)}
@@ -104,7 +106,7 @@ nav a.today{background:var(--accent);border-color:var(--accent);color:var(--acce
     <li class="stop"><time>10:00</time><h3>متحف الفنون الجميلة <span>Museum of Fine Arts</span></h3><p>يعود للعمل اليوم، 9:00–18:30. المجموعة المصرية والقاعة الرومانسكية أبرز ما فيه، وساعتان تكفيان.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=1966867525584544569">الموقع في خرائط غوغل</a></li>
     <li class="stop"><time>12:30</time><img src="img/04.jpg" alt="Heroes' Square" width="960" height="540" loading="lazy"><h3>ساحة الأبطال <span>Heroes' Square</span></h3><p>أمام المتحف مباشرة، ثم غداء في المنطقة.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=2945254061740385654">الموقع في خرائط غوغل</a></li>
     <li class="stop"><time>14:00</time><img src="img/05.jpg" alt="Vajdahunyad Castle" width="960" height="540" loading="lazy"><h3>قلعة فايداهونياد وفاراجليغيت <span>Vajdahunyad Castle</span></h3><p>المهرجان الشتوي والعجلة الدوّارة بجانب القلعة، إن كان قائماً هذه السنة.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=13616603132990431118">الموقع في خرائط غوغل</a></li>
-    <li class="stop"><time>16:00</time><img src="img/06.jpg" alt="Városligeti Műjégpálya" width="960" height="540" loading="lazy"><h3>حلبة التزلج في حديقة المدينة <span>Városligeti Műjégpálya</span></h3><p>جلسة المساء 16:00–21:00. الأحذية تُستأجر هناك، وخذوا نقداً لمبلغ التأمين وقفازات.</p><span class="tag">تذكرة أونلاين أفضل</span><br><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=330443277748293048">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>16:00</time><img src="img/06.jpg" alt="Városligeti Műjégpálya" width="960" height="540" loading="lazy"><h3>حلبة التزلج في حديقة المدينة <span>Városligeti Műjégpálya</span></h3><p>جلسة المساء 16:00–21:00. التذاكر محجوزة لثمانية أشخاص وتصلح لأي جلسة. الأحذية تُستأجر هناك، وخذوا نقداً لمبلغ التأمين وقفازات.</p><span class="tag done">تم الحجز</span><br><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=330443277748293048">الموقع في خرائط غوغل</a></li>
     <li class="stop"><time>19:00</time><img src="img/07.jpg" alt="Városháza park" width="960" height="540" loading="lazy"><h3>مهرجان الشتاء في حديقة البلدية <span>Városháza park</span></h3><p>قرب ساحة دياك، أهدأ من الأسواق الكبيرة. ثم العشاء في المركز.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=7727997552856704925">الموقع في خرائط غوغل</a></li>
   </ol>
 </section>
@@ -117,7 +119,7 @@ nav a.today{background:var(--accent);border-color:var(--accent);color:var(--acce
     <li class="stop"><time>09:45</time><img src="img/09.jpg" alt="Matthias Church" width="960" height="540" loading="lazy"><h3>كنيسة ماتياش <span>Matthias Church</span></h3><p>بجانب الحصن مباشرة.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=7120316958362913493">الموقع في خرائط غوغل</a></li>
     <li class="stop"><time>11:00</time><img src="img/10.jpg" alt="Hungarian National Gallery" width="960" height="540" loading="lazy"><h3>قلعة بودا والمعرض الوطني <span>Hungarian National Gallery</span></h3><p>اليوم للمتاحف لأنها تغلق الاثنين. مفتوح 10:00–18:00.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=3450571415413343693">الموقع في خرائط غوغل</a></li>
     <li class="stop"><time>14:00</time><h3>مقهى روسفورم <span>Ruszwurm Cukrászda</span></h3><p>أقدم حلواني في المدينة. جرّبوا كعكة الكريمة.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=16497301985358086280">الموقع في خرائط غوغل</a></li>
-    <li class="stop"><time>16:30</time><img src="img/11.jpg" alt="Lumina Park Budapest" width="960" height="540" loading="lazy"><h3>لومينا بارك، جزيرة مارغريت <span>Lumina Park Budapest</span></h3><p>مجسّمات ضوئية، يفتح 16:30–21:00. باص 26 يدخل الجزيرة حتى المدخل.</p><span class="tag">تذكرة</span><br><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=11188338468561810524">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>16:30</time><img src="img/11.jpg" alt="Lumina Park Budapest" width="960" height="540" loading="lazy"><h3>لومينا بارك، جزيرة مارغريت <span>Lumina Park Budapest</span></h3><p>مجسّمات ضوئية، يفتح 16:30–21:00. باص 26 يدخل الجزيرة حتى المدخل. التذاكر محجوزة لموعد 16:30.</p><span class="tag done">تم الحجز</span><br><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=11188338468561810524">الموقع في خرائط غوغل</a></li>
     <li class="stop"><time>19:30</time><h3>رحلة مسائية في الدانوب</h3><p>ساعة تقريباً. رصيف الانطلاق مكتوب في تأكيد الحجز، وأغلبها بين جسر السلاسل وجسر إليزابيث.</p><span class="tag">حجز مسبق</span></li>
   </ol>
 </section>
@@ -160,7 +162,8 @@ nav a.today{background:var(--accent);border-color:var(--accent);color:var(--acce
   <h2>الحجوزات</h2>
   <ul class="list">
     <li>عشاء عيد الميلاد <span>الجمعة 20:30</span></li>
-    <li>تذاكر حلبة التزلج <span>السبت 16:00</span></li>
+    <li class="ok">تذاكر حلبة التزلج <span>السبت 16:00 · تم الحجز</span></li>
+    <li class="ok">تذاكر لومينا بارك <span>الأحد 16:30 · تم الحجز</span></li>
     <li>الرحلة النهرية <span>الأحد 19:30</span></li>
     <li>جولة البرلمان <span>الاثنين 9:30</span></li>
     <li>مقهى نيويورك <span>الاثنين 17:30</span></li>
