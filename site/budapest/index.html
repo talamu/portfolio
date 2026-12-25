@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بودابست في الكريسماس</title>
+<meta name="claude:search" content="برنامج رحلة إلى بودابست من 25 إلى 29 ديسمبر 2026 مقسّم حسب الأيام. كل محطة لها وقت وملاحظة قصيرة وزر يفتح موقعها في خرائط غوغل. يشمل أسواق الكريسماس وترام الأضواء وحلبة التزلج وقائمة الحجوزات. Budapest Christmas trip itinerary with Google Maps links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: one phone-width column; sticky day strip on top, each day a timeline hanging off a thin rail. */
+:root{
+  --bg:#edf1f6; --surface:#ffffff; --ink:#14233b; --muted:#5b6a80; --line:#cfd8e4;
+  --accent:#b9770a; --accent-ink:#ffffff; --note:#1f6a5a;
+  --display:"Reem Kufi","IBM Plex Sans Arabic",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0c1524; --surface:#152238; --ink:#e7edf6; --muted:#9aa9be; --line:#2a3a55;
+  --accent:#f2b84b; --accent-ink:#14233b; --note:#7fd1bd; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1524; --surface:#152238; --ink:#e7edf6; --muted:#9aa9be; --line:#2a3a55;
+  --accent:#f2b84b; --accent-ink:#14233b; --note:#7fd1bd; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--body)}
+.wrap{max-width:620px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:28px 0 14px}
+header h1{font-size:30px;line-height:1.3}
+header p{margin:6px 0 0;color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding:0;list-style:none}
+.facts li{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px}
+.facts b{font-weight:600}
+</style>
+<header class="wrap">
+  <h1>بودابست في الكريسماس</h1>
+  <p>25 – 29 ديسمبر 2026 · خمسة أيام</p>
+  <ul class="facts">
+    <li><b>الوصول:</b> الجمعة 14:00</li>
+    <li><b>المغادرة:</b> الثلاثاء 12:00</li>
+    <li><b>الفندق:</b> مركز المدينة</li>
+  </ul>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav a{flex:1 0 auto;text-align:center;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500;white-space:nowrap}
+nav a.today{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+</style>
+<nav aria-label="أيام الرحلة"><div class="wrap">
+  <a href="#fri" data-d="25">الجمعة 25</a>
+  <a href="#sat" data-d="26">السبت 26</a>
+  <a href="#sun" data-d="27">الأحد 27</a>
+  <a href="#mon" data-d="28">الاثنين 28</a>
+  <a href="#tue" data-d="29">الثلاثاء 29</a>
+  <a href="#book">الحجوزات</a>
+</div></nav>
+
+<style>
+.day{padding:26px 0 6px}
+.day h2{font-size:22px}
+.day .sub{color:var(--muted);font-size:14px;margin:2px 0 14px}
+.stops{list-style:none;margin:0;padding:0;border-inline-start:2px solid var(--line)}
+.stop{position:relative;padding:0 16px 18px 0}
+.stop::before{content:"";position:absolute;inset-inline-start:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.stop time{display:block;font-size:13px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;direction:ltr;text-align:right}
+.stop h3{font-family:var(--body);font-size:17px;font-weight:600;line-height:1.45}
+.stop h3 span{display:block;font-size:13px;font-weight:400;color:var(--muted);direction:ltr;text-align:right}
+.stop p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.tag{display:inline-block;margin-top:6px;font-size:12px;font-weight:600;color:var(--note);border:1px solid var(--note);border-radius:6px;padding:0 7px}
+.map{display:inline-flex;align-items:center;gap:6px;margin-top:8px;text-decoration:none;font-size:14px;font-weight:500;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:5px 12px}
+.map::before{content:"";width:9px;height:9px;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg)}
+.pics{margin-inline-start:6px}
+.pics::before{border-radius:2px;transform:none}
+.stop img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:6px 0 8px;background:var(--line)}
+</style>
+<main class="wrap">
+
+<section class="day" id="fri">
+  <h2>الجمعة 25 ديسمبر</h2>
+  <p class="sub">يوم العيد: الأسواق والأضواء. أغلب المحال والمتاحف مغلقة.</p>
+  <ol class="stops">
+    <li class="stop"><time>14:00</time><h3>الوصول وتسجيل الدخول في الفندق</h3><p>وضع الحقائب والخروج مباشرة، فالأسواق تغلق باكراً اليوم.</p></li>
+    <li class="stop"><time>15:30</time><img src="img/01.jpg" alt="Vörösmarty tér" width="960" height="540" loading="lazy"><h3>سوق ساحة فوروشمارتي <span>Vörösmarty tér</span></h3><p>نبدأ به لأنه يغلق 18:00 في العيد. غداء خفيف من الأكشاك.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=18198023574061993396">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>17:30</time><img src="img/02.jpg" alt="St. Stephen's Basilica" width="960" height="540" loading="lazy"><h3>سوق الكاتدرائية وعرض الأضواء <span>St. Stephen's Basilica</span></h3><p>العرض الثلاثي الأبعاد على الواجهة، وحلبة تزلج صغيرة حول الشجرة. السوق حتى 20:00.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=15943583449437158603">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>19:15</time><img src="img/03.jpg" alt="Jászai Mari tér" width="960" height="540" loading="lazy"><h3>ترام الأضواء، خط 2 <span>Jászai Mari tér</span></h3><p>اصعدوا من محطة البداية واجلسوا من جهة النهر. افحصوا في موقع BKK أي خط عليه الترام المضيء اليوم.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=14049146963803920361">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>20:30</time><h3>عشاء عيد الميلاد</h3><p>أغلب المطاعم مغلقة أو ممتلئة الليلة.</p><span class="tag">حجز مسبق</span></li>
+  </ol>
+</section>
+
+<section class="day" id="sat">
+  <h2>السبت 26 ديسمبر</h2>
+  <p class="sub">يوم حديقة المدينة. مترو M1 الأصفر من المركز حتى محطة Hősök tere.</p>
+  <ol class="stops">
+    <li class="stop"><time>10:00</time><h3>متحف الفنون الجميلة <span>Museum of Fine Arts</span></h3><p>يعود للعمل اليوم، 9:00–18:30. المجموعة المصرية والقاعة الرومانسكية أبرز ما فيه، وساعتان تكفيان.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=1966867525584544569">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>12:30</time><img src="img/04.jpg" alt="Heroes' Square" width="960" height="540" loading="lazy"><h3>ساحة الأبطال <span>Heroes' Square</span></h3><p>أمام المتحف مباشرة، ثم غداء في المنطقة.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=2945254061740385654">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>14:00</time><img src="img/05.jpg" alt="Vajdahunyad Castle" width="960" height="540" loading="lazy"><h3>قلعة فايداهونياد وفاراجليغيت <span>Vajdahunyad Castle</span></h3><p>المهرجان الشتوي والعجلة الدوّارة بجانب القلعة، إن كان قائماً هذه السنة.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=13616603132990431118">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>16:00</time><img src="img/06.jpg" alt="Városligeti Műjégpálya" width="960" height="540" loading="lazy"><h3>حلبة التزلج في حديقة المدينة <span>Városligeti Műjégpálya</span></h3><p>جلسة المساء 16:00–21:00. الأحذية تُستأجر هناك، وخذوا نقداً لمبلغ التأمين وقفازات.</p><span class="tag">تذكرة أونلاين أفضل</span><br><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=330443277748293048">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>19:00</time><img src="img/07.jpg" alt="Városháza park" width="960" height="540" loading="lazy"><h3>مهرجان الشتاء في حديقة البلدية <span>Városháza park</span></h3><p>قرب ساحة دياك، أهدأ من الأسواق الكبيرة. ثم العشاء في المركز.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=7727997552856704925">الموقع في خرائط غوغل</a></li>
+  </ol>
+</section>
+
+<section class="day" id="sun">
+  <h2>الأحد 27 ديسمبر</h2>
+  <p class="sub">تلة بودا صباحاً، الأضواء والنهر مساءً. باص 16 من ساحة دياك إلى القلعة.</p>
+  <ol class="stops">
+    <li class="stop"><time>09:00</time><img src="img/08.jpg" alt="Fisherman's Bastion" width="960" height="540" loading="lazy"><h3>حصن الصيادين <span>Fisherman's Bastion</span></h3><p>باكراً قبل الزحام. أفضل إطلالة على البرلمان.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=3397469662292958790">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>09:45</time><img src="img/09.jpg" alt="Matthias Church" width="960" height="540" loading="lazy"><h3>كنيسة ماتياش <span>Matthias Church</span></h3><p>بجانب الحصن مباشرة.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=7120316958362913493">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>11:00</time><img src="img/10.jpg" alt="Hungarian National Gallery" width="960" height="540" loading="lazy"><h3>قلعة بودا والمعرض الوطني <span>Hungarian National Gallery</span></h3><p>اليوم للمتاحف لأنها تغلق الاثنين. مفتوح 10:00–18:00.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=3450571415413343693">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>14:00</time><h3>مقهى روسفورم <span>Ruszwurm Cukrászda</span></h3><p>أقدم حلواني في المدينة. جرّبوا كعكة الكريمة.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=16497301985358086280">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>16:30</time><img src="img/11.jpg" alt="Lumina Park Budapest" width="960" height="540" loading="lazy"><h3>لومينا بارك، جزيرة مارغريت <span>Lumina Park Budapest</span></h3><p>مجسّمات ضوئية، يفتح 16:30–21:00. باص 26 يدخل الجزيرة حتى المدخل.</p><span class="tag">تذكرة</span><br><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=11188338468561810524">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>19:30</time><h3>رحلة مسائية في الدانوب</h3><p>ساعة تقريباً. رصيف الانطلاق مكتوب في تأكيد الحجز، وأغلبها بين جسر السلاسل وجسر إليزابيث.</p><span class="tag">حجز مسبق</span></li>
+  </ol>
+</section>
+
+<section class="day" id="mon">
+  <h2>الاثنين 28 ديسمبر</h2>
+  <p class="sub">البرلمان، الهدايا، والحي اليهودي. المتاحف الكبرى مغلقة اليوم.</p>
+  <ol class="stops">
+    <li class="stop"><time>09:30</time><img src="img/12.jpg" alt="Parliament Visitor Centre" width="960" height="540" loading="lazy"><h3>جولة داخل البرلمان <span>Parliament Visitor Centre</span></h3><p>الدخول من مركز الزوار تحت الأرض، شمال المبنى. 45 دقيقة تقريباً.</p><span class="tag">حجز مسبق</span><br><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=6065426796674396604">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>11:30</time><img src="img/13.jpg" alt="Vörösmarty tér" width="960" height="540" loading="lazy"><h3>سوق فوروشمارتي: شراء الهدايا <span>Vörösmarty tér</span></h3><p>آخر يوم لأكشاك الحِرف اليدوية.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=18198023574061993396">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>13:00</time><img src="img/14.jpg" alt="Central Market Hall" width="960" height="540" loading="lazy"><h3>سوق القاعة الكبرى <span>Central Market Hall</span></h3><p>بابريكا وهدايا، والغداء في الطابق العلوي. يغلق 18:00.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=11568679947849051852">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>15:00</time><img src="img/15.jpg" alt="Dohány Street Synagogue" width="960" height="540" loading="lazy"><h3>كنيس دوهاني والحي اليهودي <span>Dohány Street Synagogue</span></h3><p>مفتوح حتى 18:00 اليوم. حوله أزقة وجداريات ومحال مصممين مستقلين.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=4695195454765303304">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>17:30</time><img src="img/16.jpg" alt="New York Café" width="960" height="540" loading="lazy"><h3>مقهى نيويورك <span>New York Café</span></h3><p>أفخم مقاهي المدينة.</p><span class="tag">حجز مسبق</span><br><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=4261763148092989728">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>20:00</time><img src="img/17.jpg" alt="Szimpla Kert" width="960" height="540" loading="lazy"><h3>سيمبلا كيرت <span>Szimpla Kert</span></h3><p>أشهر "روين بار"، تجربة بصرية حتى بدون شرب. بديل: جولة أخيرة في ترام الأضواء.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=2771757573889662372">الموقع في خرائط غوغل</a></li>
+  </ol>
+</section>
+
+<section class="day" id="tue">
+  <h2>الثلاثاء 29 ديسمبر</h2>
+  <p class="sub">صباح خفيف قرب الفندق. الحقائب جاهزة من الصباح.</p>
+  <ol class="stops">
+    <li class="stop"><time>09:00</time><img src="img/18.jpg" alt="Hungarian State Opera" width="960" height="540" loading="lazy"><h3>شارع أندراشي ودار الأوبرا <span>Hungarian State Opera</span></h3><p>فطور ومشي قصير. الأوبرا من الخارج أو البهو.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=2392345033008516046">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>10:15</time><img src="img/02.jpg" alt="St. Stephen's Basilica" width="960" height="540" loading="lazy"><h3>قبة الكاتدرائية ثم السوق <span>St. Stephen's Basilica</span></h3><p>إطلالة أخيرة من الأعلى. السوق يفتح 11:00 لهدايا اللحظة الأخيرة.</p><a class="map" target="_blank" rel="noopener" href="https://maps.google.com/maps?cid=15943583449437158603">الموقع في خرائط غوغل</a></li>
+    <li class="stop"><time>12:00</time><h3>المغادرة</h3><p>إن كان 12:00 موعد إقلاع الطائرة، غادروا الفندق قرابة 9:00 وألغوا برنامج الصباح.</p></li>
+  </ol>
+</section>
+
+<style>
+#book{padding:26px 0 10px}
+#book h2{font-size:22px;margin-bottom:10px}
+.list{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.list li{display:flex;gap:12px;justify-content:space-between;padding:10px 14px;border-top:1px solid var(--line)}
+.list li:first-child{border-top:0}
+.list span{color:var(--muted);font-size:14px;white-space:nowrap}
+.tips{margin:22px 0 40px;padding:0 18px 0 0;color:var(--muted);font-size:15px}
+.tips li{margin-bottom:6px}
+.tips b{color:var(--ink);font-weight:600}
+</style>
+<section id="book">
+  <h2>الحجوزات</h2>
+  <ul class="list">
+    <li>عشاء عيد الميلاد <span>الجمعة 20:30</span></li>
+    <li>تذاكر حلبة التزلج <span>السبت 16:00</span></li>
+    <li>الرحلة النهرية <span>الأحد 19:30</span></li>
+    <li>جولة البرلمان <span>الاثنين 9:30</span></li>
+    <li>مقهى نيويورك <span>الاثنين 17:30</span></li>
+  </ul>
+  <ul class="tips">
+    <li><b>المواصلات:</b> بطاقة 72 ساعة تغطي المترو والترام والباص، وترام الأضواء بتذكرة عادية.</li>
+    <li><b>مترو M1:</b> من Vörösmarty tér إلى الأوبرا وساحة الأبطال وحديقة المدينة على خط واحد.</li>
+    <li><b>25 و26 ديسمبر:</b> المحال مغلقة، فاشتروا ماء ووجبات خفيفة عند الوصول.</li>
+    <li><b>الساعات:</b> مأخوذة من المصادر المنشورة في 24 ديسمبر. راجعوا الأماكن يوم الزيارة.</li>
+  </ul>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var now=new Date();
+  if(now.getFullYear()===2026&&now.getMonth()===11){
+    var a=document.querySelector('nav a[data-d="'+now.getDate()+'"]');
+    if(a){a.classList.add('today');a.setAttribute('aria-current','date');}
+  }
+  document.querySelectorAll('.stop').forEach(function(s){
+    var m=s.querySelector('.map'),n=s.querySelector('h3 span');
+    if(!m||!n)return;
+    var p=document.createElement('a');
+    p.className='map pics';p.target='_blank';p.rel='noopener';
+    p.href='https://www.google.com/search?tbm=isch&q='+encodeURIComponent(n.textContent+' Budapest');
+    p.textContent='صور المكان';
+    m.insertAdjacentElement('afterend',p);
+  });
+  document.querySelectorAll('nav a').forEach(function(l){
+    l.addEventListener('click',function(e){
+      var t=document.getElementById(l.getAttribute('href').slice(1));
+      if(t){e.preventDefault();t.scrollIntoView();}
+    });
+  });
+})();
+</script>
+</body>
+</html>
